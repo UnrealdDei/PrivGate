@@ -1,0 +1,6 @@
+-r requirements.txt
+datasets>=2.20
+matplotlib>=3.8
+numpy>=1.26
+pandas>=2.2
+seaborn>=0.13

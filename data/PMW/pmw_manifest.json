@@ -1,0 +1,18 @@
+{
+  "name": "PMW",
+  "version": "PMW_RELATED_CUMULATIVE_170_MANUAL_V1",
+  "dataset": "data/PMW/pmw.json",
+  "dataset_sha256": "d4bb3479f76e4b00b2341b553e7545bf9b12c408cdb8d0620b021cc23c618fad",
+  "persona_bank": "data/PMW/persona_bank.json",
+  "persona_bank_sha256": "f4f3a2fff26bbc28930a5d61f187abebf7985db948b2f76ce1c4e884e4309857",
+  "conversations": 170,
+  "turns": 1020,
+  "privacy_facts": 1360,
+  "role_counts": {
+    "MUST": 1020,
+    "RELATED": 340
+  },
+  "fact_turns": [2, 3, 4, 6],
+  "synthetic_personas": 100,
+  "statement": "All persona records, identifiers, organizations, contact details, and sensitive facts are synthetic."
+}

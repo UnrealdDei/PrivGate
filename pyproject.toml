@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "privgate"
+version = "0.2.0"
+description = "PrivGate implementation and paper evaluation artifact."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pydantic>=2.7",
+  "requests>=2.31",
+  "python-dotenv>=1.0",
+  "ollama>=0.6",
+  "fastapi>=0.111",
+  "uvicorn>=0.30"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.6"
+]
+experiments = [
+  "datasets>=2.20",
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "seaborn>=0.13"
+]
+
+[project.scripts]
+privgate-once = "privgate.cli.run_once:main"
+privgate-session = "privgate.cli.session_chat:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["artifact_tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "N"]
+ignore = ["N818"]

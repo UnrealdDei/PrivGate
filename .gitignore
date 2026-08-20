@@ -1,0 +1,62 @@
+# Secrets and local configuration
+.env
+.env.*
+!env.example
+*.pem
+*.key
+
+# Python and test artifacts
+__pycache__/
+*.py[cod]
+*.zip
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+build/
+dist/
+
+# Generated experiment artifacts
+runs/
+logs/
+outputs*/
+traces/
+*.log
+*.tmp
+
+# Models and external repositories
+models/
+external/
+*.bin
+*.gguf
+*.safetensors
+
+# Data that must be obtained from its original publisher
+data/PUPA_TNB_safe.csv
+
+# Construction-time and internal design records
+docs/superpowers/
+docs/EXPERIMENTS_MEDQA_CN.md
+docs/MIGRATION_CN.md
+docs/PAPER_SESSION_START_HERE_CN.md
+tests/
+data/PMW/*generation_records*.jsonl
+data/PMW/archive/
+data/PMW/conversation_persona_mapping.json
+data/PMW/pmw_cumulative_dev_30.json
+data/PMW/pmw_cumulative_dev_generation_manifest.json
+data/PMW/pmw_cumulative_dev_validation_report.json
+data/PMW/wildchat_privacy_synth_170_cumulative.json
+data/PMW/wildchat_privacy_synth_170_cumulative_manifest.json
+data/PMW/wildchat_privacy_synth_170_revised.json
+data/PMW/pmw_manifest.source.json
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+nul

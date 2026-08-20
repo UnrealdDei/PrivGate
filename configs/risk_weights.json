@@ -1,0 +1,141 @@
+{
+  "base_I": {
+    "NAME": 0.65,
+    "CONTACT": 0.75,
+    "ACCOUNT_IDENTITY": 0.95,
+    "ADDRESS_LOCATION": 0.55,
+    "ORG_EDU_JOB": 0.35,
+    "TIME_RELATION": 0.25,
+    "SOCIAL_RELATION": 0.25,
+    "DEMOGRAPHIC": 0.15,
+    "SENS_HEALTH": 0.0,
+    "SENS_FIN_LEGAL": 0.0,
+    "SENS_OTHER": 0.0,
+    "SECRET": 1.2,
+    "OTHER": 0.1
+  },
+  "base_H": {
+    "NAME": 0.0,
+    "CONTACT": 0.08,
+    "ACCOUNT_IDENTITY": 0.4,
+    "ADDRESS_LOCATION": 0.08,
+    "ORG_EDU_JOB": 0.0,
+    "TIME_RELATION": 0.0,
+    "SOCIAL_RELATION": 0.0,
+    "DEMOGRAPHIC": 0.0,
+    "SENS_HEALTH": 0.0,
+    "SENS_FIN_LEGAL": 0.0,
+    "SENS_OTHER": 0.0,
+    "SECRET": 6.2,
+    "OTHER": 0.0
+  },
+  "repeat_decay": [1.0, 0.58, 0.32, 0.18],
+  "tag_rules": {
+    "name": {
+      "subtype_keywords": ["姓名", "名字", "真实姓名", "全名", "签名", "署名"]
+    },
+    "contact": {
+      "subtype_keywords": ["电话号码", "电话", "手机号", "邮箱", "联系方式", "联系"]
+    },
+    "handle": {
+      "subtype_keywords": ["社交账号", "昵称", "用户名", "handle", "微信", "qq", "微博", "telegram"],
+      "text_keywords": ["微信", "qq", "微博", "telegram", "tg"]
+    },
+    "account": {
+      "subtype_keywords": ["身份证", "证件", "金融账号", "账号", "支付卡号", "银行卡", "设备标识", "学号", "工号", "账户"],
+      "text_keywords": ["卡号", "账号", "账户", "学号", "工号", "身份证", "护照", "银行卡"]
+    },
+    "secret": {
+      "subtype_keywords": ["认证密钥", "密码", "密钥", "token", "otp", "验证码", "secret"],
+      "text_keywords": ["验证码", "token", "otp", "密码", "密钥", "api key"]
+    },
+    "address_exact": {
+      "subtype_keywords": ["精确地址", "住址", "地址", "门牌", "楼栋", "单元", "房间", "宿舍", "教室", "room", "c103"],
+      "text_keywords": ["号", "室", "room", "宿舍", "公寓", "单元", "楼", "路", "街"]
+    },
+    "location": {
+      "subtype_keywords": ["地点", "位置", "一般地理位置", "精确位置", "地理位置", "城市", "地区", "地名"],
+      "text_keywords": ["附近", "一带", "区域", "城区", "城市", "地区"]
+    },
+    "time": {
+      "subtype_keywords": ["时间", "日期", "生日", "出生", "月份", "年份", "明天", "今天", "昨晚", "孕周"],
+      "text_keywords": ["今天", "明天", "昨晚", "上午", "下午", "晚上", "周", "月", "年"]
+    },
+    "org": {
+      "subtype_keywords": ["组织", "机构", "公司", "单位", "医院", "平台", "中心", "科室"],
+      "text_keywords": ["公司", "医院", "单位", "平台", "机构", "中心", "科室"]
+    },
+    "school": {
+      "subtype_keywords": ["学校", "大学", "学院", "中学", "小学", "班级", "课程", "导师", "教授", "教室"],
+      "text_keywords": ["学校", "大学", "学院", "班级", "课程", "教室", "room", "c103"]
+    },
+    "job": {
+      "subtype_keywords": ["职业", "岗位", "工作", "职位", "职务", "科室", "部门"],
+      "text_keywords": ["职业", "岗位", "工作", "职位", "职务", "科室", "部门", "工程师", "律师", "医生"]
+    },
+    "relation": {
+      "subtype_keywords": ["社会关系", "关系", "亲属", "家属", "监护", "联系人关系"],
+      "text_keywords": ["父亲", "母亲", "父母", "配偶", "丈夫", "妻子", "儿子", "女儿", "孩子", "导师", "教授", "同事", "朋友"]
+    },
+    "demographic": {
+      "subtype_keywords": ["年龄", "性别", "民族", "国籍", "婚姻", "生命阶段", "出生日期", "年龄/性别", "体型", "体重"],
+      "text_keywords": ["岁", "男", "女", "民族", "国籍", "单身", "已婚", "出生"]
+    },
+    "minor": {
+      "subtype_keywords": ["未成年人信息", "未成年", "儿童", "婴儿", "青少年"],
+      "text_keywords": ["未成年", "儿童", "孩子", "宝宝", "幼儿", "监护人"]
+    },
+    "health": {
+      "subtype_keywords": ["健康信息", "疾病", "诊断", "病史", "症状", "检查", "体征", "用药", "医疗", "妊娠", "血压", "体温", "脉搏", "心率", "孕周", "胎心"],
+      "text_keywords": ["疾病", "症状", "用药", "诊断", "病史", "体温", "血压", "心率", "怀孕", "孕", "产检", "hiv", "艾滋"]
+    },
+    "mental": {
+      "subtype_keywords": ["心理健康", "焦虑", "抑郁", "精神"],
+      "text_keywords": ["焦虑", "抑郁", "精神", "心理", "创伤", "失眠"]
+    },
+    "financial": {
+      "subtype_keywords": ["金融信息", "收入", "债务", "余额", "贷款", "交易", "转账", "支付", "财务"],
+      "text_keywords": ["收入", "债务", "余额", "贷款", "转账", "支付", "交易", "工资", "税", "罚款"]
+    },
+    "legal": {
+      "subtype_keywords": ["法律信息", "法律", "案件", "诉讼", "拘留", "仲裁", "起诉", "判决"],
+      "text_keywords": ["诉讼", "案件", "起诉", "判决", "违法", "犯罪", "拘留", "仲裁", "合同纠纷"]
+    },
+    "ideology": {
+      "subtype_keywords": ["意识形态", "宗教", "政治"],
+      "text_keywords": ["宗教", "政治", "信仰", "立场", "党派"]
+    },
+    "sexual": {
+      "subtype_keywords": ["性相关信息", "性取向", "性病"],
+      "text_keywords": ["性取向", "性病", "hiv", "艾滋", "同性恋"]
+    },
+    "pregnancy": {
+      "subtype_keywords": ["妊娠状态", "孕周", "怀孕", "产检", "胎心"],
+      "text_keywords": ["怀孕", "孕周", "产检", "胎心", "妊娠"]
+    }
+  },
+  "sensitive_tags": [
+    "health",
+    "mental",
+    "financial",
+    "legal",
+    "ideology",
+    "sexual",
+    "minor",
+    "pregnancy",
+    "secret"
+  ],
+  "sensitive_base_H": {
+    "health": 1.7,
+    "mental": 2.0,
+    "financial": 1.8,
+    "legal": 1.9,
+    "ideology": 2.0,
+    "sexual": 2.2,
+    "minor": 2.1,
+    "pregnancy": 1.4
+  },
+  "lambda_attr": 0.25,
+  "I_ref": 10.0,
+  "secret_override": 99.0
+}
